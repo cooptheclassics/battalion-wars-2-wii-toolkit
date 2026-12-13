@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "battalion-wars-2-wii-toolkit",
+  "name": "Battalion Wars 2 Co-op Kit",
+  "system": "Wii",
+  "edition": "USA v1.0",
+  "mode": "2-4 players command armies together",
+  "requirements": "Battalion Wars 2 USA v1.0 ROM, Wii emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/battalion-wars-2-wii-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
